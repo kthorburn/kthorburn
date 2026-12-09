@@ -1,10 +1,20 @@
 # Ken Thorburn
 
-I like to write code to fix problems that mostly exist because of other code.
+I build tested, documented data models in dbt and Snowflake for financial reporting, and I work in SQL and Python. I'm currently pursuing an M.S. in Computer Science (Machine Learning) at Georgia Tech.
 
-Currently writing software for every problem I have. Enjoy.
+## Data projects
 
-## Problems I Had, and What I Did About Them
+### 📈 "What have S&P 500 companies actually been talking about for the last ten years?"
+**[Earnings Call Theme Explorer](https://github.com/kthorburn/CSE6242_Final_Project)**: a topic modeling pipeline over a decade of earnings calls. *Georgia Tech CSE 6242 team project.*
+
+- **Sources and volume:** 20,523 earnings call transcripts for S&P 500 companies, 2014 to 2024, pulled from the API Ninjas transcript API using dated index constituent lists and tagged with GICS sector and sub-industry.
+- **Processing:** pandas flattens the nested JSON to one row per call. Cleaning keeps alphabetic words, drops common first names and short sentences, and lemmatizes with spaCy before building a 1,000-term unigram and bigram document-term matrix.
+- **Modeling:** LDA, NMF and BERTopic compared at 50 to 200 topics on coherence and topic diversity. The final 100-topic LDA model is grouped into 4 clusters and subclusters with hierarchical clustering on cosine distance, then labeled and regrouped with GPT-4.1.
+- **Outputs:** document-topic and topic-word tables, averaged by sector and year, feeding a Tableau workbook and a zoomable D3.js circle-packing chart with year and sector filters.
+
+`Python` `NLP` `LDA` `LLMs` `D3.js` `Tableau`
+
+## Small tools I built for myself
 
 ### 🔔 "My AI agent has been waiting for me to click Run for 40 minutes."
 **[Cursor Approval Alert](https://github.com/kthorburn/Cursor-Screenviewer-Notifications)**: a repeating chime whenever Cursor's Agent is waiting on an Allow or Run approval. It's built for workplaces where auto-run is off and a human has to approve every command. It never clicks anything for you and never phones home. You can use a multi-monitor screen watcher (pure-NumPy template matching) or a Cursor hooks integration with no dependencies.
@@ -21,14 +31,9 @@ Currently writing software for every problem I have. Enjoy.
 
 `HTML` `JavaScript` `Python` `GitHub Pages`
 
-### 📈 "What have S&P 500 companies actually been talking about for the last ten years?"
-**[Earnings Call Theme Explorer](https://github.com/kthorburn/CSE6242_Final_Project)**: LDA topic modeling, hierarchical clustering, and LLM relabeling across a decade of earnings call transcripts, explorable in Tableau and a custom D3.js circle-packing chart. *Georgia Tech CSE 6242 team project.*
+## Tools
 
-`Python` `NLP` `LDA` `LLMs` `D3.js` `Tableau`
-
-## Usually Reaching For
-
-Python · JavaScript · TypeScript · SQL · NumPy · D3.js · Tableau
+SQL · Python · dbt · Snowflake · JavaScript · TypeScript · D3.js
 
 ## Connect
 
