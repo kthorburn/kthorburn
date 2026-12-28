@@ -31,6 +31,11 @@ I build tested, documented data models in dbt and Snowflake for financial report
 
 `HTML` `JavaScript` `Python` `GitHub Pages`
 
+### 🎲 "I wanted a board game night where the TV is the board and every phone is a hand of cards."
+**[Kentan](https://github.com/kthorburn/Kentan)**: a settle-and-trade board game for 2 to 6 people. A laptop runs the game and shows a 3D island on the TV, and each player joins from their phone by scanning a code on the same Wi-Fi, with nothing to install. It has computer players, and every move is saved to disk so you can stop and pick a game back up later.
+
+`JavaScript` `Node.js` `Three.js` `WebSockets`
+
 ## Tools
 
 SQL · Python · dbt · Snowflake · JavaScript · TypeScript · D3.js
