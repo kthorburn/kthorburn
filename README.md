@@ -1,6 +1,9 @@
 # Ken Thorburn
 
-I build tested, documented data models in dbt and Snowflake for financial reporting, and I work in SQL and Python. I'm currently pursuing an M.S. in Computer Science (Machine Learning) at Georgia Tech.
+I build tested, documented data models in dbt and Snowflake for financial reporting, and I work in SQL and Python. 
+
+M.S. in Computer Science (Machine Learning) at Georgia Tech.
+B.S. in Mechanical Engineering at University of Delaware.
 
 ## Data projects
 
